@@ -1,0 +1,65 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Catalog</title>
+</head>
+
+<body>
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Genre</th>
+        <th>Publication Year</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>House Of Leaves</td>
+        <td>Mark Z. Danielewski</td>
+        <td>Psychological Horror</td>
+        <td>2000</td>
+      </tr>
+      <tr>
+        <td>Blood Meridian</td>
+        <td>Cormac McCarthy</td>
+        <td>Historical Fiction</td>
+        <td>1985</td>
+      </tr>
+      <tr>
+        <td>Jojo's Bizzare Adventure</td>
+        <td>Hiroiko Araki</td>
+        <td>Shounen</td>
+        <td>1987</td>
+      </tr>
+      <tr>
+        <td>The Bible 2</td>
+        <td>Z. M. Thomas</td>
+        <td>Epic</td>
+        <td>2022</td>
+      </tr>
+      <tr>
+        <td>The Bible</td>
+        <td>God</td>
+        <td>Love</td>
+        <td>Dawn of Time</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="4">Total Books: 5</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+
+</html>
+
+** end of index.html **
+
